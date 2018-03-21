@@ -1,5 +1,3 @@
-# Debugging
-
 When writing fulfillment logic sometimes it's easier to debug the logic locally rather than continuously deploying kind-of broken code to test it.
 
 ### Getting a Jobber Access Token
