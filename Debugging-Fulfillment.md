@@ -54,7 +54,7 @@ After getting a token you need to build a fulfillment request that has the requi
 
 ### Calling into the Fulfillment Service
 
-Use any HttpClient to fire off a request into the fulfillment service. Make sure the above json is included in your request body. If you are using the default port then the fulfillment service should be hosted on:
+Use any HttpClient to fire off a `POST` request into the fulfillment service. Make sure the above json is included in your request body. If you are using the default port then the fulfillment service should be hosted on:
 
 ```
 http://localhost:5000/fulfillment
